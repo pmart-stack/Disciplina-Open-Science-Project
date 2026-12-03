@@ -1,0 +1,9 @@
+This is the result of my recent efforts to learn how to create and manage a github repository.
+
+All the data and scripts included in this repository are meant for testing purposes only.
+
+All files and scripts marked as 'teste' are randomly generated tables with values that do not reflect any real-world observations.
+
+Numbers included before each folder are place for planning and organizational purposes, but are not important for the purposes of the testing environment here.
+
+The script file marked as setup must be run in order to associate your R Studio environment with the github repository.
