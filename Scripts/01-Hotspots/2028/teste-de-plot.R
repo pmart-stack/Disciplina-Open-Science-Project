@@ -5,6 +5,7 @@ install.packages("ggplot2")
 library(ggplot2)
 
 ## Then, we change the item 'teste' so it understand the first line as a header.
+## If you've ran the previous script from this version, this step is not necessary.
 
 teste <- read.table(
   here::here(
