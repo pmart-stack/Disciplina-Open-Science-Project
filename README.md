@@ -2,7 +2,9 @@ This is the result of my recent efforts to learn how to create and manage a gith
 
 All the data and scripts included in this repository are meant for testing purposes only.
 
-All files and scripts marked as 'teste' are randomly generated tables with values that do not reflect any real-world observations.
+All files marked as 'teste' are randomly generated tables with values that do not reflect any real-world observations.
+
+All scripts include instructions, are can be executed as-is as long as the Rproject file is present as in the repository.
 
 Numbers included before each folder's name are placed there for planning and organizational purposes, but are not important for the purposes of the testing environment here.
 
